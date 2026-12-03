@@ -12,11 +12,11 @@ class Solution {
             if(i!=s.length()-1) demo.append(' '); 
             while(i<s.length() && s.charAt(i)==' ') i++;
         }
-        System.out.print(demo);
+        //System.out.print(demo);
 
         String[] words = demo.toString().split(" ");
         reverse(words, 0, words.length-1);
-        System.out.println(Arrays.toString(words));
+        //System.out.println(Arrays.toString(words));
 
         StringBuilder xxx = new StringBuilder();
         for(String a:words){

@@ -3,13 +3,11 @@ class Solution {
         if(hamsters.length()==1 && hamsters.charAt(0)=='H') return -1;
         if(hamsters.length()==1 && hamsters.charAt(0)=='.') return 0;
         char[] arr = hamsters.toCharArray();
-        
+
         int count = 0;
-        int i=0;
-        while(i<arr.length){
+        for(int i=0;i<arr.length;i++){
             if(i==0){
                 if(arr[i]=='.' || arr[i]=='B'){
-                    i++;
                     continue;
                 }
                 else if(arr[i]=='H'){
@@ -18,7 +16,6 @@ class Solution {
                         arr[i+1] = 'B';
                         count++;
                     }
-                    i++;
                 }
             }
             else if(i==arr.length-1){
@@ -29,28 +26,23 @@ class Solution {
                         count++;
                     }
                 }
-                i++;
             }
             else{
                 if(arr[i]=='H'){
                     if(arr[i-1]=='B'){
-                        i++;
                         continue;
                     }else if(arr[i+1]=='.'){
                         arr[i+1] = 'B';
                         count++;
-                        i++;
                         continue;
                     }else if(arr[i-1]=='.'){
                         arr[i-1] = 'B';
                         count++;
-                        i++;
                         continue;
                     }else{
                         return -1;
                     }
                 }else if(arr[i]=='.'  || arr[i]=='B'){
-                    i++;
                     continue;
                 }
             }

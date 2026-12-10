@@ -12,8 +12,6 @@ class Solution {
                 nums[idx] = newVal;
                 map.remove(oldVal);
                 map.put(newVal, idx);
-            }else{
-                continue;
             }
         }
         return nums;

@@ -7,7 +7,8 @@ class Solution {
         for(int i=0;i<operations.length;i++){
             int oldVal = operations[i][0];
             int newVal = operations[i][1];
-            if(map.containsKey(oldVal)){
+            if(!map.containsKey(oldVal)) continue;
+            else{
                 int idx = map.get(oldVal);
                 nums[idx] = newVal;
                 map.remove(oldVal);
